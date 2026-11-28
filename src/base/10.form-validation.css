@@ -1,8 +1,8 @@
 /* theme colors */
 
 /* :not(:placeholder-shown) -> instead of [value] */
-:is(input, textarea):not(:placeholder-shown):not(:focus):invalid {
-  --color-control: var(--color-error) !important; 
+:is(input:not([type=file]), textarea):not(:placeholder-shown):not(:focus):invalid {
+  --color-control: var(--color-error) !important;
   --color-borders: var(--color-error) !important;
   --color-textual: var(--color-error) !important;
   --color-outline: var(--color-error) !important;
@@ -12,31 +12,31 @@
   border-color: var(--color-outline) !important;
 }
 
-:is(input, textarea):not(:placeholder-shown):not(:focus):invalid {
-  --color-borders: var(--color-error) !important; 
-  --color-outline: var(--color-error) !important; 
-  --color-control: var(--color-error) !important; 
+:is(input:not([type=file]), textarea):not(:placeholder-shown):not(:focus):invalid {
+  --color-borders: var(--color-error) !important;
+  --color-outline: var(--color-error) !important;
+  --color-control: var(--color-error) !important;
 
-  background: var(--color-control-light-3) !important; 
+  background: var(--color-control-light-3) !important;
   border-color: var(--color-outline) !important;
 }
 
-:is(input, textarea):not(:placeholder-shown):valid + .error,
-:is(input, textarea):not(:placeholder-shown):focus + .error,
-:is(input, textarea):placeholder-shown + .error {
-  color: inherit !important; 
+:is(input:not([type=file]), textarea):not(:placeholder-shown):valid+.error,
+:is(input:not([type=file]), textarea):not(:placeholder-shown):focus+.error,
+:is(input:not([type=file]), textarea):placeholder-shown+.error {
+  color: inherit !important;
 }
 
-:is(input, textarea):not(:placeholder-shown):not(:focus):invalid + .error {
+:is(input:not([type=file]), textarea):not(:placeholder-shown):not(:focus):invalid+.error {
   --color-textual: var(--color-error) !important;
 }
 
-:is(input, textarea):placeholder-shown:not(:focus):invalid {
+:is(input:not([type=file]), textarea):placeholder-shown:not(:focus):invalid {
   --color-control: var(--color-base);
   --color-borders: var(--color-base);
   --color-outline: var(--color-primary);
   --color-accents: var(--color-secondary);
-  
+
   background: var(--color-control-light-5) !important;
   border-color: var(--color-borders-light-1) !important;
 }
