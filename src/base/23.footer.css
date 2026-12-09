@@ -13,3 +13,7 @@ footer>*:first-child {
 footer>*:last-child {
   padding-bottom: var(--space-m);
 }
+
+footer> :has( :is(article, aside, div, nav, menu, section, h1, h2, h3, h4, h5, h6, hgroup, p, ul, ol, table, dt, dl)) {
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
