@@ -1,4 +1,4 @@
-/* base */ 
+/* base */
 
 hr {
   height: var(--height-hr);
@@ -18,9 +18,8 @@ html {
   font-size: 100%;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-    -webkit-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-
 }
 
 body {
@@ -58,11 +57,14 @@ h4 {
   font-size: var(--font-size-lg);
 }
 
-h4, h5, h5 {
+h4,
+h5,
+h5 {
   font-weight: var(--font-weight-subhead);
 }
 
-nav, menu {
+nav,
+menu {
   font-family: var(--font-family-navi);
 }
 
