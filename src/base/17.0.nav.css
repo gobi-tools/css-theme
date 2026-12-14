@@ -16,6 +16,7 @@ menu a {
   gap: var(--space-2xs);
   align-items: center;
   vertical-align: middle;
+  -webkit-tap-highlight-color: transparent;
 }
 
 nav a :is(svg, img),
